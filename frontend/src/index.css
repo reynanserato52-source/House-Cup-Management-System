@@ -1,0 +1,71 @@
+/* Import Inter font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles */
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* House color utilities */
+.bg-house-blue { background-color: #3B82F6; }
+.bg-house-green { background-color: #22C55E; }
+.bg-house-yellow { background-color: #EAB308; }
+.bg-house-orange { background-color: #F97316; }
+.bg-house-red { background-color: #EF4444; }
+
+.text-house-blue { color: #3B82F6; }
+.text-house-green { color: #22C55E; }
+.text-house-yellow { color: #EAB308; }
+.text-house-orange { color: #F97316; }
+.text-house-red { color: #EF4444; }
+
+.border-house-blue { border-color: #3B82F6; }
+.border-house-green { border-color: #22C55E; }
+.border-house-yellow { border-color: #EAB308; }
+.border-house-orange { border-color: #F97316; }
+.border-house-red { border-color: #EF4444; }
+
+/* Animation utilities */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Card hover effect */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
